@@ -1,0 +1,38 @@
+﻿Variável no R,Variável no banco (aba Matrizes 2x2),Descrição
+IDMatriz,ID da matriz,Identificador da matriz 2×2 (M01 a M56); remete à planilha Rastreabilidade_matrizes_QUADAS2.xlsx
+Codigo,Código Rayyan,Código do registro no Rayyan
+Estudo,Estudo,Primeiro autor e ano de publicação
+Ano,Ano,Ano de publicação
+Analise,Análise,CCR; Adenoma avançado; CCR estádio I e II (sempre contra controles com colonoscopia negativa)
+Conjunto,Conjunto,Principal ou Sensibilidade
+TP,Verdadeiros positivos,Número de verdadeiros positivos (VP)
+FP,Falsos positivos,Número de falsos positivos (FP)
+FN,Falsos negativos,Número de falsos negativos (FN)
+TN,Verdadeiros negativos,Número de verdadeiros negativos (VN)
+Especime,Espécime,"Sangue (plasma, soro ou vesículas extracelulares) ou Fezes"
+TipoTeste,Tipo de teste,miRNA isolado ou Painel de miRNAs
+ModeloClinico,Modelo inclui dados clínicos,"Sim quando o escore diagnóstico incorpora idade, sexo ou outra variável clínica"
+Desenho,Desenho,Caso-controle ou Coorte
+Regiao,Região,Ásia; Europa; Américas; África e Oriente Médio
+Populacao,População de origem,Rastreamento; Sintomáticos ou diagnóstico; Mista; Não relatada
+ValidacaoIndependente,Validação independente,Sim apenas quando modelo e limiar foram fixados antes da aplicação a uma coorte separada (item 2.2 do QUADAS-2 = Sim)
+TipoCoorte,Tipo de coorte da matriz,Validação independente (modelo e limiar fixados antes); Coorte de validação (limiar definido na própria coorte ou origem não descrita); Coorte única; Combinada
+OrigemMatriz,Origem da matriz,"Relatada no artigo ou Reconstruída a partir de sensibilidade, especificidade e tamanhos amostrais"
+MatrizCoerente,Matriz coerente com o publicado,Sim quando valores inteiros compatíveis com o tamanho amostral reproduzem a sensibilidade e a especificidade publicadas
+SemSobreposicao,Sem sobreposição de população,Sim quando a população não se sobrepõe à de outra matriz da mesma análise
+SensibilidadePublicada,Sensibilidade publicada,Proporção relatada no artigo
+EspecificidadePublicada,Especificidade publicada,Proporção relatada no artigo
+PctEstadioInicial,% estádio 0 a II,Percentual de casos em estádio 0 a II entre os estadiados
+PctReto,% reto,Percentual de tumores localizados no reto
+DoentesMasculino,Casos do sexo masculino,Número de homens entre os casos
+DoentesFeminino,Casos do sexo feminino,Número de mulheres entre os casos
+ControlesMasculino,Controles do sexo masculino,Número de homens entre os controles
+ControlesFeminino,Controles do sexo feminino,Número de mulheres entre os controles
+QuadasSelecao,QUADAS-2 seleção de pacientes,"Risco de viés: Baixo, Alto ou Incerto (consenso das revisoras)"
+QuadasTesteIndice,QUADAS-2 teste índice,"Risco de viés na coorte da matriz: Baixo, Alto ou Incerto"
+QuadasPadraoReferencia,QUADAS-2 padrão de referência,"Risco de viés: Baixo, Alto ou Incerto"
+QuadasFluxoTempo,QUADAS-2 fluxo e tempo,"Risco de viés na coorte da matriz: Baixo, Alto ou Incerto"
+AplicabilidadeSelecao,Aplicabilidade seleção de pacientes,"Preocupação: Baixa, Alta ou Incerta"
+AplicabilidadeTesteIndice,Aplicabilidade teste índice,"Preocupação: Baixa, Alta ou Incerta"
+AplicabilidadePadraoReferencia,Aplicabilidade padrão de referência,"Preocupação: Baixa, Alta ou Incerta"
+QuadasDominiosDivergentes,Domínios QUADAS-2 com divergência inicial,Número de domínios em que as revisoras divergiram antes do consenso

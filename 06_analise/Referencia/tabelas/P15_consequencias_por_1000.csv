@@ -1,0 +1,5 @@
+"Cenario","VP","IC95VP","FN","IC95FN","FP","IC95FP","VN","IC95VN"
+"Rastreamento 0,5% (BLUE-C)",4,"4 a 4",1,"1 a 1",158,"116 a 214",837,"781 a 879"
+"Rastreamento 0,8% (ECLIPSE)",7,"6 a 7",1,"1 a 2",157,"115 a 213",835,"779 a 877"
+"Pós-FIT positivo 3,0% (Corley 2017)",25,"23 a 26",5,"4 a 7",154,"113 a 208",816,"762 a 857"
+"Sintomáticos 3,3% (NICE FIT)",27,"25 a 29",6,"4 a 8",153,"112 a 208",814,"759 a 855"

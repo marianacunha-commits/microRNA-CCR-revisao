@@ -1,0 +1,5 @@
+"Analise","k","Tau2Sensibilidade","Tau2FPR","Correlacao","IP95Sensibilidade","IP95Especificidade"
+"CCR principal",28,0.638,0.79,0.17,"0.48 a 0.96","0.47 a 0.97"
+"CCR sangue",14,0.512,0.296,-0.53,"0.56 a 0.96","0.71 a 0.96"
+"CCR fezes",14,0.812,0.926,0.79,"0.38 a 0.96","0.33 a 0.96"
+"Adenoma avançado",8,0.347,0.19,-0.22,"0.35 a 0.87","0.60 a 0.91"

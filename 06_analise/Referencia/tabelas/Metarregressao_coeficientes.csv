@@ -1,0 +1,7 @@
+"Covariavel","Contraste","k","OR_sensibilidade","IC95_sensibilidade","p_sensibilidade","OR_especificidade","IC95_especificidade","p_especificidade"
+"Espécime (pré-especificada)","Sangue x Fezes",28,"1.48","0.78 a 2.82",0.231,"2.33","1.21 a 4.49",0.0117
+"Validação independente (pré-especificada)","Sim x Não",28,"1.48","0.55 a 3.95",0.437,"0.81","0.30 a 2.24",0.69
+"Região (pré-especificada)","Ásia x Fora da Ásia",28,"0.93","0.42 a 2.05",0.849,"1.75","0.76 a 4.04",0.19
+"Tipo de teste (exploratória)","miRNA isolado x Painel de miRNAs",28,"0.68","0.35 a 1.30",0.242,"1.82","0.90 a 3.70",0.0973
+"% de estádio I e II (exploratória)","por 10 pontos percentuais",21,"0.87","0.69 a 1.11",0.279,"1.17","0.88 a 1.55",0.269
+"% de reto (exploratória)","por 10 pontos percentuais",13,"1.46","1.12 a 1.90",0.00543,"1.13","0.81 a 1.59",0.473
