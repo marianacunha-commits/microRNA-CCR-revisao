@@ -1,0 +1,6 @@
+"Análise","k","τ² sensibilidade","τ² taxa de falsos positivos","Correlação","IP95% sensibilidade","IP95% especificidade"
+"CCR principal","28","0,638","0,790","0,17","0,48 a 0,96","0,47 a 0,97"
+"CCR sangue","14","0,512","0,296","−0,53","0,56 a 0,96","0,71 a 0,96"
+"CCR fezes","14","0,812","0,926","0,79","0,38 a 0,96","0,33 a 0,96"
+"Adenoma avançado","8","0,347","0,190","−0,22","0,35 a 0,87","0,60 a 0,91"
+"CCR estádios I e II","5","0,203","0,143","não estimável (bivariado no limite: −1,00)","0,59 a 0,92","0,65 a 0,91"

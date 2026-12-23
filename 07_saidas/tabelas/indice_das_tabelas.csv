@@ -1,0 +1,19 @@
+"arquivo","legenda_na_tese","linhas"
+"tabela_01.csv","Tabela 1 – Características dos estudos nas três análises principais",11
+"tabela_02.csv","Tabela 2 – Estimativas resumidas das análises principais",5
+"tabela_03.csv","Tabela 3 – Resumo dos achados e certeza da evidência",3
+"quadro_01.csv","Quadro 1 – Hipóteses, critérios de decisão e resultados dos testes",9
+"quadro_02.csv","Quadro 2 – Metanálises anteriores de acurácia diagnóstica dos microRNAs no câncer colorretal e esta revisão",7
+"tabela_04.csv","Tabela 4 – Características dos estudos incluídos na revisão sistemática (n = 39)",39
+"tabela_05.csv","Tabela 5 – Matrizes 2×2 das 56 comparações analisadas",56
+"tabela_06.csv","Tabela 6 – Estimativas resumidas da metanálise nas análises principais e de sensibilidade",25
+"tabela_07.csv","Tabela 7 – Heterogeneidade entre estudos e intervalos de predição de 95%",5
+"tabela_08.csv","Tabela 8 – Metarregressão bivariada no conjunto principal de câncer colorretal",7
+"tabela_09.csv","Tabela 9 – Análise de influência: retirada de um estudo por vez (câncer colorretal, k = 28)",28
+"tabela_10.csv","Tabela 10 – Pesos relativos aproximados no modelo bivariado (adenoma avançado, k = 8)",8
+"tabela_11.csv","Tabela 11 – Probabilidade pós-teste segundo a probabilidade pré-teste de cada cenário",8
+"tabela_12.csv","Tabela 12 – Consequências por 1.000 testados",8
+"tabela_13.csv","Tabela 13 – Perfil de evidência GRADE por domínio",6
+"tabela_13_parte_02.csv","Tabela 13 – Perfil de evidência GRADE por domínio",9
+"tabela_14.csv","Tabela 14 – Bases de dados, datas da busca e registros recuperados",5
+"tabela_15.csv","Tabela 15 – Nomenclatura dos microRNAs citados na tese segundo o miRBase, versão 23.1",63

@@ -1,0 +1,8 @@
+"Revisão","Espécime e testes","Estudos","Sensibilidade","Especificidade","AUC","Colonoscopia negativa exigida","Modelo e certeza da evidência"
+"Carter et al., 2017","Sangue; microRNA isolado","34*","76%","76%","NR","Não","Univariado; sem GRADE"
+"Yau et al., 2019","Fezes; isolados e combinações","17","58,8%","84,8%","0,811","Não","Bivariado; sem GRADE"
+"Sur et al., 2022","Sangue e outros espécimes; painéis","20","85%","79%","0,915","Não","Univariado; sem GRADE"
+"Schwab e Nonaka, 2025","Sangue e saliva","37","76%","83%","0,87","Não","Efeitos aleatórios; sem GRADE"
+"Khan et al., 2025","Painéis; vários espécimes","29","85%","84%","0,90","Não","Bivariado; sem GRADE"
+"Emile et al., 2025","Revisão guarda-chuva de 26 revisões","–","59% a 76%","64% a 89%","–","–","–"
+"Esta revisão","Sangue e fezes; isolados e painéis","28","82,1%","84,2%","0,897","Sim","Bivariado, com intervalos de predição; GRADE: certeza muito baixa"

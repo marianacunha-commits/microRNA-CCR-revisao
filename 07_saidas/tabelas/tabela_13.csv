@@ -1,0 +1,7 @@
+"Domínio","Câncer colorretal (k = 28)","Adenoma avançado (k = 8)","CCR estádios I e II (k = 5)"
+"Risco de viés","Muito grave: 28/28 com alto risco em ≥ 1 domínio","Muito grave: 8/8 com alto risco em ≥ 1 domínio","Muito grave: 5/5 com alto risco em ≥ 1 domínio"
+"Evidência indireta","Grave: cenário de rastreamento em 3/28; 21/28 da Ásia; testes índice distintos sintetizados como classe","Grave: aplicabilidade da seleção com preocupação alta em 4/8; padrão de referência com preocupação alta em 5/8 (definições operacionais de adenoma avançado heterogêneas)","Grave: ausência de populações assintomáticas prospectivas; estádio 0 incluído em Chen YX 2023"
+"Inconsistência","Grave: IP95% Se 0,48–0,96; Sp 0,47–0,97","Grave: IP95% Se 0,35–0,87; Sp 0,60–0,91","Grave: IP95% Se 0,59–0,92; Sp 0,65–0,91 (modelos univariados)"
+"Imprecisão","Não grave: tamanho ótimo de informação atingido; nos dois limites do IC de VN e FP, a carga de colonoscopias adicionais não favorece o uso isolado","Não grave: tamanho ótimo de informação atingido; nos dois limites do IC, o balanço entre colonoscopias adicionais e lesões não detectadas não favorece o uso isolado","Não grave: tamanho ótimo de informação atingido (338 casos; 710 controles); nos dois limites do IC, o balanço entre colonoscopias adicionais e lesões não detectadas não favorece o uso isolado"
+"Viés de publicação","Sem evidência de assimetria (Deeks, P = 0,47)","Não avaliado (k < 10)","Não avaliado (k < 10)"
+"Certeza","⨁◯◯◯ Muito baixa","⨁◯◯◯ Muito baixa","⨁◯◯◯ Muito baixa"
