@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "Se usar estes dados ou códigos, cite o pacote conforme os dados abaixo."
 title: "Dados, códigos e documentação da revisão sistemática com metanálise sobre a acurácia diagnóstica de microRNAs circulantes e fecais no câncer colorretal e no adenoma avançado"
 type: dataset
-version: 1.0.0
-date-released: 2026-12-22
-# O DOI consta do registro no Zenodo.
+version: 1.0.1
+date-released: 2026-12-23
+doi: 10.5281/zenodo.25549973
 license:
   - CC-BY-4.0
   - MIT

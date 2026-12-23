@@ -92,7 +92,7 @@
 "QUADAS2 aplicabilidade padrão de referência (consenso)",,"Preocupação: Baixa, Alta ou Incerta"
 ,,
 "Aba Matrizes 2x2","Nome no arquivo Banco_R_metanalise.csv",
-"ID da matriz","IDMatriz","Identificador da matriz 2×2 (M01 a M56); remete à planilha Rastreabilidade_matrizes_QUADAS2.xlsx"
+"ID da matriz","IDMatriz","Identificador da matriz 2×2 (M01 a M56); as 44 matrizes reconstruídas estão detalhadas em matrizes_reconstruidas.csv e no suplemento S2"
 "Código Rayyan","Codigo","Código do registro no Rayyan"
 "Estudo","Estudo","Primeiro autor e ano de publicação"
 "Ano","Ano","Ano de publicação"
@@ -130,9 +130,27 @@
 "Aplicabilidade padrão de referência","AplicabilidadePadraoReferencia","Preocupação: Baixa, Alta ou Incerta"
 "Domínios QUADAS-2 com divergência inicial","QuadasDominiosDivergentes","Número de domínios em que as revisoras divergiram antes do consenso"
 ,,
+"Arquivo matrizes_reconstruidas.csv",,"Traz só as matrizes reconstruídas. Código Rayyan, Estudo, Análise, Conjunto e Espécime têm a definição dada acima"
+"ID matriz",,"Identificador da matriz 2×2, igual ao campo ID da matriz de matrizes_2x2_56.csv"
+"Coorte da matriz",,"Coorte do estudo da qual vêm os participantes da matriz (por exemplo, única, validação ou combinada), com observação sobre a origem do limiar, quando pertinente"
+"miRNA ou painel",,"MicroRNA ou combinação avaliada como teste índice, com o nome usado no artigo; a correspondência com o miRBase está em 07_saidas/tabelas/tabela_15.csv"
+"Limiar",,"Limiar de positividade do teste índice e método de definição, como publicados"
+"VP",,"Verdadeiros positivos: casos com teste índice positivo"
+"FP",,"Falsos positivos: controles com teste índice positivo"
+"FN",,"Falsos negativos: casos com teste índice negativo"
+"VN",,"Verdadeiros negativos: controles com teste índice negativo"
+"Casos analisados",,"Número de participantes com a condição-alvo na matriz (VP + FN)"
+"Controles analisados",,"Número de participantes sem a condição-alvo na matriz (FP + VN)"
+"Recrutados, perdas e denominadores",,"Participantes recrutados, excluídos e analisados, como descritos no artigo, e conferência dos denominadores usados na matriz"
+"Se publicada",,"Sensibilidade relatada no artigo, em proporção de 0 a 1"
+"Se da matriz",,"Sensibilidade recalculada a partir da matriz: VP / (VP + FN)"
+"Sp publicada",,"Especificidade relatada no artigo, em proporção de 0 a 1"
+"Sp da matriz",,"Especificidade recalculada a partir da matriz: VN / (VN + FP)"
+"Se/Sp reproduzidas com o n",,"Sim quando valores inteiros compatíveis com o número analisado reproduzem os valores publicados; Não, com a medida não reproduzida entre parênteses. Equivale ao campo Matriz coerente com o publicado de matrizes_2x2_56.csv"
+,,
 "Convenções",,
 "Não relatado",,"Informação não descrita no artigo"
 "Não se aplica",,"Campo sem aplicação ao estudo (por exemplo, comparação não avaliada)"
-"Siglas",,"CCR: câncer colorretal; AA: adenoma avançado; AUC: área sob a curva ROC; FIT: teste imunoquímico fecal; IC95%: intervalo de confiança de 95%"
+"Siglas",,"CCR: câncer colorretal; AA: adenoma avançado; AUC: área sob a curva ROC; FIT: teste imunoquímico fecal; IC95%: intervalo de confiança de 95%; Se: sensibilidade; Sp: especificidade; NR: não relatado"
 "Termos entre aspas",,"Termos transcritos do artigo original"
 "Banco_R_metanalise.csv",,"Mesmas 56 matrizes da aba Matrizes 2x2, com nomes de variáveis lidos pelo script Analise_metanalise_miRNA_CCR.R; TP, FP, FN e TN são os nomes exigidos pelo pacote mada"

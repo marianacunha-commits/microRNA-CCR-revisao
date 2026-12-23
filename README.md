@@ -2,7 +2,7 @@
 
 Pacote de reprodutibilidade da tese de doutorado de Mariana Paula Cunha Gonçalves, orientada pela Profa. Dra. Vivian Resende, no Programa de Pós-Graduação em Ciências Aplicadas à Cirurgia e à Oftalmologia da Faculdade de Medicina da Universidade Federal de Minas Gerais (UFMG).
 
-Registro no PROSPERO: CRD420261451001. O DOI deste pacote consta do registro no Zenodo, gerado a cada versão publicada neste repositório.
+Registro no PROSPERO: CRD420261451001. DOI do pacote, válido para todas as versões: https://doi.org/10.5281/zenodo.25549973. Cada versão tem também um DOI próprio, indicado no Zenodo.
 
 *English summary. Data, code and documentation for a systematic review and meta-analysis of the diagnostic accuracy of circulating and faecal microRNAs for colorectal cancer and advanced adenoma (39 studies, 56 two-by-two tables). All meta-analytic estimates in the thesis can be reproduced by running `06_analise/executar_pacote.R`.*
 
@@ -18,7 +18,7 @@ Permitir que um leitor independente confira a seleção dos estudos, os dados ex
 | `02_busca` | Estratégias das quatro bases, registros por base, lista dos 2.432 registros únicos após a deduplicação por DOI e título e os 901 registros do PubMed |
 | `03_selecao` | Os 230 relatórios selecionados para o texto completo, com a decisão de cada revisora, as 179 exclusões com motivo, a legenda dos motivos e o fluxograma PRISMA 2020 |
 | `04_extracao` | Dados extraídos dos 39 estudos, as 56 matrizes 2×2, as matrizes reconstruídas com os valores publicados e recalculados, o dicionário de variáveis e as referências |
-| `05_qualidade` | QUADAS-2 (julgamentos das duas revisoras, divergências e consenso), QUADAS-C dos dois estudos pareados e GRADE |
+| `05_qualidade` | QUADAS-2 (julgamentos das duas revisoras, divergências e consenso), QUADAS-C dos dois estudos pareados e GRADE (certeza por desfecho e justificativas; ver "Onde estão os julgamentos do GRADE") |
 | `06_analise` | Comandos comentados para conferir cada resultado (`COMANDOS_DO_R.md` e `comandos_para_conferencia.R`), dados de entrada, scripts completos, saídas de referência, `renv.lock` e `sessionInfo.txt` |
 | `07_saidas` | As 15 tabelas e os 2 quadros da tese em CSV e as 9 figuras |
 | `08_apendices_e_suplementos` | Apêndices A a J da tese em PDF e suplementos S1 (referências dos 39 estudos), S2 (matrizes 2×2 e rastreabilidade) e S3 (comandos do R para conferência dos resultados) |
@@ -38,6 +38,8 @@ O resultado esperado é "Conferências iguais à tese: 63 de 63". O mesmo conte�
 1. Instale o R 4.6.2 (versão usada na tese). Os pacotes e as versões estão em `06_analise/renv.lock`; os principais são mada 0.5.12, metafor 5.2.1 e lme4.
 2. Abra o R na pasta `06_analise` e execute `source("executar_pacote.R")`, ou rode `Rscript executar_pacote.R` no terminal, dentro dessa pasta.
 3. O roteiro executa os sete scripts, grava as saídas em `06_analise/Saidas` e compara cada uma com as saídas usadas na tese. O resultado esperado é "Itens idênticos: 25 de 25".
+
+As simulações que geram os intervalos de confiança usam 20.000 extrações com semente fixa, `set.seed(2026)`, declarada nos scripts e nos comandos de conferência. Por isso, os números se repetem a cada execução.
 
 O script do fluxograma PRISMA usa um dispositivo gráfico próprio do macOS (`quartz`) para gerar o PDF. Em Windows ou Linux, esse item e a comparação dos arquivos de imagem podem não ficar idênticos; as estimativas não dependem dele.
 
@@ -72,6 +74,12 @@ A Tabela 4 vem dos dados extraídos, a Tabela 5, das matrizes 2×2, a Tabela 14,
 
 No PDF dos apêndices, os números sobrescritos remetem à lista de referências da tese.
 
+## Onde estão os julgamentos do GRADE
+
+Os 60 julgamentos por domínio e desfecho, com o racional de cada um, estão na aba "Julgamento por domínio" de `06_analise/Referencia/GRADE/GRADE_DTA_corrigido_24nov2026_bruto.xlsx`, saída do script `GRADE_DTA.R`.
+
+O arquivo de entrada, `06_analise/Dados/GRADE_DTA_consenso_final_17nov2026.xlsx`, registra o consenso de 17/11/2026, quando o conjunto principal tinha 27 estudos de câncer colorretal e 7 de adenoma avançado. As análises finais têm 28 e 8, e o script atualiza as estimativas e os julgamentos. Parte dos textos de racional conserva a indicação "k = 27" do consenso original.
+
 ## Nomenclatura dos microRNAs
 
 Os arquivos de extração conservam os nomes usados nos artigos originais. Na tese, os nomes seguem o miRBase, versão 23.1. A correspondência entre o nome original, o nome atual e o número de acesso está em `07_saidas/tabelas/tabela_15.csv`.
@@ -87,6 +95,11 @@ O arquivo `MANIFEST.sha256` traz o resumo SHA-256 de cada arquivo. Para conferir
 ```bash
 shasum -a 256 -c MANIFEST.sha256
 ```
+
+## Versões
+
+- 1.0.1: correções de documentação. Definição das colunas de `matrizes_reconstruidas.csv` no dicionário; inclusão da revista e retirada da coluna vazia do PMID nos arquivos de `03_selecao`; indicação da semente, dos julgamentos do GRADE e do DOI neste README; retirada, na aba Contagens do suplemento S2, do total de referências da tese, que estava desatualizado. Nenhum dado extraído, código ou resultado mudou.
+- 1.0.0: primeira versão pública.
 
 ## Licença, citação e contato
 
