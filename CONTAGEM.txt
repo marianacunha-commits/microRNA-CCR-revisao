@@ -1,0 +1,11 @@
+Arquivos por pasta (sem contar MANIFEST.sha256 e CONTAGEM.txt)
+01_protocolo                    11
+02_busca                         7
+03_selecao                       5
+04_extracao                      5
+05_qualidade                     7
+06_analise                      39
+07_saidas                       28
+08_apendices_e_suplementos       4
+raiz                             5
+total                          111

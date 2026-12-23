@@ -1,0 +1,15 @@
+{
+  "title": "Dados, códigos e documentação da revisão sistemática com metanálise sobre a acurácia diagnóstica de microRNAs circulantes e fecais no câncer colorretal e no adenoma avançado",
+  "description": "<p>Pacote de reprodutibilidade de uma revisão sistemática com metanálise de acurácia diagnóstica (PROSPERO CRD420261451001), com 39 estudos e 56 matrizes 2×2. Contém o registro de emendas ao protocolo, as estratégias de busca, os relatórios de seleção com os motivos de exclusão, os dados extraídos, as matrizes reconstruídas, os julgamentos QUADAS-2, QUADAS-C e GRADE, os códigos em R e as tabelas e figuras da tese. Os códigos reproduzem as estimativas da metanálise apresentadas na tese.</p>",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "language": "por",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    { "name": "Gonçalves, Mariana Paula Cunha", "affiliation": "Universidade Federal de Minas Gerais", "orcid": "0009-0004-6560-8022" },
+    { "name": "Resende, Vivian", "affiliation": "Universidade Federal de Minas Gerais", "orcid": "0000-0003-4400-0427" }
+  ],
+  "keywords": ["microRNAs", "neoplasias colorretais", "adenoma", "detecção precoce de câncer", "sensibilidade e especificidade", "metanálise", "diagnostic test accuracy", "meta-analysis"],
+  "notes": "Dados e documentação sob CC BY 4.0; códigos em R sob licença MIT."
+}

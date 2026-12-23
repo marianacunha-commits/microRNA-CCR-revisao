@@ -1,0 +1,21 @@
+# saídas geradas ao rodar o pacote
+06_analise/Saidas/
+# sessões e caches do R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/staging/
+# sistema
+.DS_Store
+Thumbs.db
+# credenciais e arquivos de ambiente
+.env
+*.key
+*.pem
+# material restrito, que nunca deve entrar aqui
+*.ris
+*.nbib
+articles.csv
+customizations_log.csv
