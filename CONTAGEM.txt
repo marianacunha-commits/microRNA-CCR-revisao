@@ -4,8 +4,8 @@ Arquivos por pasta (sem contar MANIFEST.sha256 e CONTAGEM.txt)
 03_selecao                       5
 04_extracao                      5
 05_qualidade                     7
-06_analise                      39
+06_analise                      51
 07_saidas                       28
-08_apendices_e_suplementos       4
+08_apendices_e_suplementos       5
 raiz                             5
-total                          111
+total                          124

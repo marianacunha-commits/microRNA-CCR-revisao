@@ -19,9 +19,9 @@ Permitir que um leitor independente confira a seleção dos estudos, os dados ex
 | `03_selecao` | Os 230 relatórios selecionados para o texto completo, com a decisão de cada revisora, as 179 exclusões com motivo, a legenda dos motivos e o fluxograma PRISMA 2020 |
 | `04_extracao` | Dados extraídos dos 39 estudos, as 56 matrizes 2×2, as matrizes reconstruídas com os valores publicados e recalculados, o dicionário de variáveis e as referências |
 | `05_qualidade` | QUADAS-2 (julgamentos das duas revisoras, divergências e consenso), QUADAS-C dos dois estudos pareados e GRADE (certeza por desfecho e justificativas; ver "Onde estão os julgamentos do GRADE") |
-| `06_analise` | Comandos comentados para conferir cada resultado (`COMANDOS_DO_R.md` e `comandos_para_conferencia.R`), dados de entrada, scripts completos, saídas de referência, `renv.lock` e `sessionInfo.txt` |
+| `06_analise` | Comandos comentados para conferir cada resultado (`COMANDOS_DO_R.md` e `comandos_para_conferencia.R`), registros completos de entrada e saída do R (`Registros`), dados de entrada, scripts completos, saídas de referência, `renv.lock` e `sessionInfo.txt` |
 | `07_saidas` | As 15 tabelas e os 2 quadros da tese em CSV e as 9 figuras |
-| `08_apendices_e_suplementos` | Apêndices A a J da tese em PDF e suplementos S1 (referências dos 39 estudos), S2 (matrizes 2×2 e rastreabilidade) e S3 (comandos do R para conferência dos resultados) |
+| `08_apendices_e_suplementos` | Apêndices A a J da tese em PDF e suplementos S1 (referências dos 39 estudos), S2 (matrizes 2×2 e rastreabilidade), S3 (comandos do R para conferência dos resultados) e S4 (registro de entradas e saídas do R) |
 
 ## Como conferir os resultados passo a passo
 
@@ -32,6 +32,14 @@ source("comandos_para_conferencia.R", echo = TRUE)
 ```
 
 O resultado esperado é "Conferências iguais à tese: 63 de 63". O mesmo conteúdo está em Word, no suplemento S3.
+
+## Registro completo de entradas e saídas do R
+
+A pasta `06_analise/Registros` traz nove arquivos de texto, gravados pelo próprio R, com todos os comandos executados (linhas iniciadas por `>` ou `+`) e todas as respostas do programa. O suplemento S4 reúne os nove registros em Word e indica, em um quadro, onde conferir cada tabela e figura da tese. Para gravá-los novamente, abra o R na pasta `06_analise` e use:
+
+```r
+source("refazer_registros.R")
+```
 
 ## Como reproduzir as análises completas
 
@@ -54,6 +62,10 @@ O script do fluxograma PRISMA usa um dispositivo gráfico próprio do macOS (`qu
 | 5 | `Figuras_QUADAS2.R` | Figuras 2 e 6 |
 | 6 | `Fluxograma_PRISMA_2020.R` | Figura 1 |
 | 7 | `Metarregressao_coeficientes_e_especime.R` | Coeficientes da Tabela 8 e comparação entre sangue e fezes em subconjuntos |
+| 8 | `Tabelas_gravadas.R` | Leitura das tabelas gravadas, na ordem da tese, e cálculo das linhas S6a e S6b da Tabela 6 |
+| 9 | `Conferencia_das_saidas.R` | Comparação das saídas com as usadas na tese e versões dos pacotes |
+
+Os scripts 1 a 7 são executados por `executar_pacote.R`; os nove, por `refazer_registros.R`.
 
 A Tabela 4 vem dos dados extraídos, a Tabela 5, das matrizes 2×2, a Tabela 14, do registro de buscas e a Tabela 15, da conferência no miRBase. A Figura 5 é um esquema conceitual.
 
@@ -78,7 +90,7 @@ No PDF dos apêndices, os números sobrescritos remetem à lista de referências
 
 Os 60 julgamentos por domínio e desfecho, com o racional de cada um, estão na aba "Julgamento por domínio" de `06_analise/Referencia/GRADE/GRADE_DTA_corrigido_24nov2026_bruto.xlsx`, saída do script `GRADE_DTA.R`.
 
-O arquivo de entrada, `06_analise/Dados/GRADE_DTA_consenso_final_17nov2026.xlsx`, registra o consenso de 17/11/2026, quando o conjunto principal tinha 27 estudos de câncer colorretal e 7 de adenoma avançado. As análises finais têm 28 e 8, e o script atualiza as estimativas e os julgamentos. Parte dos textos de racional conserva a indicação "k = 27" do consenso original.
+O arquivo de entrada, `06_analise/Dados/GRADE_DTA_consenso_final_17nov2026.xlsx`, registra o consenso de 17/11/2026, quando o conjunto principal tinha 27 estudos de câncer colorretal e 7 de adenoma avançado. As análises finais têm 28 e 8, e o script atualiza as estimativas e os julgamentos. Parte dos textos de racional conserva a indicação "k = 27" do consenso original. A aba "Parecer independente V.R." mantém as anotações de acompanhamento daquela data.
 
 ## Nomenclatura dos microRNAs
 
@@ -98,6 +110,7 @@ shasum -a 256 -c MANIFEST.sha256
 
 ## Versões
 
+- 1.0.2: inclusão do registro completo de entradas e saídas do R (pasta `06_analise/Registros`, script `refazer_registros.R` e suplemento S4) e do cálculo da linha S6a da Tabela 6, que não aparecia em nenhum script; atualização dos apêndices, dos suplementos S1 e S2, das tabelas em CSV e da Figura 5 conforme a versão atual da tese (numeração das referências, seções citadas na Tabela 15 e o termo microRNA por extenso); correção de uma remissão no suplemento S3 e do rótulo de região do estudo DENEB em `04_extracao/matrizes_2x2_56.csv` (Ásia, como nas análises e na tese). Nenhuma matriz, estimativa ou resultado mudou.
 - 1.0.1: correções de documentação. Definição das colunas de `matrizes_reconstruidas.csv` no dicionário; inclusão da revista e retirada da coluna vazia do PMID nos arquivos de `03_selecao`; indicação da semente, dos julgamentos do GRADE e do DOI neste README; retirada, na aba Contagens do suplemento S2, do total de referências da tese, que estava desatualizado. Nenhum dado extraído, código ou resultado mudou.
 - 1.0.0: primeira versão pública.
 

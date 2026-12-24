@@ -306,7 +306,7 @@ Sangue x fezes: OR da especificidade             | obtido: 2,33 (1,21 a 4,49)   
 
 **Onde está na tese.** Seções 3.6 e 4.10.
 
-**Como funciona.** O modelo misto da função glmer() usa a verossimilhança binomial exata. O valor de P fica ligeiramente acima do limiar de Bonferroni (0,0167), e é por isso que a Conclusão apresenta os dois resultados.
+**Como funciona.** O modelo misto da função glmer() usa a verossimilhança binomial exata. O valor de P fica ligeiramente acima do limiar de Bonferroni (0,0167), e é por isso que a tese apresenta os dois resultados.
 
 Comando:
 

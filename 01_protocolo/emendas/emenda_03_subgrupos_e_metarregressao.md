@@ -1,6 +1,6 @@
 # Emenda 3: Subgrupos e metarregressão
 
-**Protocolo registrado (versão 1.0, 16/07/2026).** Espécime, perfil de miRNA (isolado × painel), plataforma, normalização, estádio, desenho, região, características dos pacientes e risco de viés (QUADAS-2)
+**Protocolo registrado (versão 1.0, 16/07/2026).** Espécime, perfil de microRNA (isolado × painel), plataforma, normalização, estádio, desenho, região, características dos pacientes e risco de viés (QUADAS-2)
 
 **O que foi executado.** Covariáveis principais: espécime, validação independente (não prevista no protocolo) e região. Exploratórias: tipo de teste índice, delineamento, proporção de estádios I e II e proporção de tumores retais. Plataforma não analisada
 

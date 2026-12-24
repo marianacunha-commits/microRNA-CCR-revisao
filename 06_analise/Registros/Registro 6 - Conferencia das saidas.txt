@@ -1,0 +1,73 @@
+> # =====================================================================
+> # Compara cada saída gerada pelos roteiros com a versão usada na tese
+> # (pasta Referencia/ e pasta Figuras/) e registra as versões do R e dos
+> # pacotes. Resultado esperado: 25 de 25 itens idênticos.
+> # =====================================================================
+> igual <- c()
+> compara <- function(item, a, b) {
++   igual <<- c(igual, identical(a, b))
++   cat(format(item, width = 52), if (identical(a, b)) "idêntico\n" else "DIFERE\n")
++ }
+> 
+> # Tabelas em CSV
+> for (f in list.files("../Referencia/tabelas"))
++   compara(f, read.csv(file.path("../Referencia/tabelas", f)), read.csv(file.path("tabelas", f)))
+Especime_subconjuntos.csv                            idêntico
+Heterogeneidade.csv                                  idêntico
+Metarregressao_coeficientes.csv                      idêntico
+Metarregressao_exploratoria.csv                      idêntico
+Metarregressao_preespecificada.csv                   idêntico
+P12_leave_one_out.csv                                idêntico
+P14_pos_teste.csv                                    idêntico
+P15_consequencias_por_1000.csv                       idêntico
+Pesos_adenoma_avancado.csv                           idêntico
+Resultados_metanalise.csv                            idêntico
+Tabela_descritiva_CCR_principal.csv                  idêntico
+> compara("Analises_complementares.csv", read.csv("../Referencia/Analises_complementares.csv"), read.csv("Analises_complementares.csv"))
+Analises_complementares.csv                          idêntico
+> 
+> # Planilha do GRADE
+> g <- "GRADE/GRADE_DTA_corrigido_24nov2026_bruto.xlsx"
+> for (aba in c("Estimativas e IP", "Efeitos por 1.000", "Imprecisão GRADE 37", "Certeza por desfecho", "Sumário de achados (SoF)"))
++   compara(paste("GRADE:", aba), openxlsx::read.xlsx(file.path("../Referencia", g), aba), openxlsx::read.xlsx(g, aba))
+GRADE: Estimativas e IP                              idêntico
+GRADE: Efeitos por 1.000                             idêntico
+GRADE: Imprecisão GRADE 37                           idêntico
+GRADE: Certeza por desfecho                          idêntico
+GRADE: Sumário de achados (SoF)                      idêntico
+> 
+> # Figuras (comparação pela soma de verificação MD5 do arquivo)
+> md5 <- function(f) unname(tools::md5sum(f))
+> for (f in c("Fig_forest_CCR.png", "Fig_SROC_CCR.png", "Fig_forest_adenoma_avancado.png", "Fig_forest_CCR_estadio_I_II.png", "Fig_Deeks_CCR.png"))
++   compara(f, md5(file.path("../Figuras", f)), md5(file.path("figuras", f)))
+Fig_forest_CCR.png                                   idêntico
+Fig_SROC_CCR.png                                     idêntico
+Fig_forest_adenoma_avancado.png                      idêntico
+Fig_forest_CCR_estadio_I_II.png                      idêntico
+Fig_Deeks_CCR.png                                    idêntico
+> for (f in c("QUADAS2_resumo.png", "QUADAS2_semaforo_por_estudo.png", "Fluxograma_PRISMA_2020.png"))
++   compara(f, md5(file.path("../Figuras", f)), md5(file.path("figuras_QUADAS2_PRISMA", f)))
+QUADAS2_resumo.png                                   idêntico
+QUADAS2_semaforo_por_estudo.png                      idêntico
+Fluxograma_PRISMA_2020.png                           idêntico
+> 
+> cat("\nItens idênticos:", sum(igual), "de", length(igual), "\n")
+
+Itens idênticos: 25 de 25 
+> 
+> # Versões
+> R.version.string
+[1] "R version 4.6.2 (2026-10-29)"
+> for (p in c("mada", "metafor", "lme4", "MASS", "readxl", "dplyr", "tidyr", "ggplot2", "stringr", "ragg", "openxlsx")) cat(format(p, width = 10), as.character(packageVersion(p)), "\n")
+mada       0.5.12 
+metafor    5.2.1 
+lme4       2.1.0 
+MASS       7.3.66 
+readxl     1.6.0 
+dplyr      1.2.1 
+tidyr      1.3.2 
+ggplot2    4.0.4 
+stringr    1.6.0 
+ragg       1.5.2 
+openxlsx   4.2.9 
+> 
